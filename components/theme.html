@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anilla UI</title>
+    <link rel="icon" type="image/png" href="../images/favicon-96x96.png" sizes="96x96"/>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg"/>
+    <link rel="shortcut icon" href="../images/favicon.ico"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png"/>
+    <meta name="apple-mobile-web-app-title" content="Anilla UI"/>
+    <link rel="manifest" href="../images/site.webmanifest"/>
+    <link rel="stylesheet" href="../src/style.css">
+    <script src="../src/theme.js"></script>
+    <script type="module" src="../src/main.js"></script>
+    <meta name="color-scheme" content="dark light">
+</head>
+<body>
+    <div>
+        <header class="flex items-center justify-between gap-4 p-6 min-w-0 sticky z-20 top-0 backdrop-blur bg-white/60 dark:bg-transparent shadow-sm">
+            <h2 class="text-3xl font-semibold truncate">
+                <a href="./theme.html">Theme</a>
+            </h2>
+            <div class="flex items-center gap-2">
+                <div class="flex items-center relative shrink-0" data-theme-trigger>
+                    <button type="button" class="flex items-center p-2 rounded-lg hover:bg-gray-50 dark:hover:bg-white/10" data-ui-dropdown="true" data-dropdown-placement="bottom-end" data-dropdown-transition-enter="transition origin-top-right duration-150" data-dropdown-transition-enter-from="scale-95 opacity-0" data-dropdown-transition-enter-to="scale-100 opacity-100" data-dropdown-transition-leave="transition origin-top-right duration-100" data-dropdown-transition-leave-from="scale-100 opacity-100" data-dropdown-transition-leave-to="scale-95 opacity-0">
+                        <svg class="dark:hidden" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v1.5m0 17V22m7.07-2.929-1.06-1.06M5.99 5.989 4.928 4.93M22 12h-1.5m-17 0H2m17.071-7.071-1.06 1.06M5.99 18.011l-1.06 1.06" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <svg class="hidden dark:block" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9m8 0v4m2-2h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <ul class="py-2 absolute w-36 rounded-lg shadow-lg ring-1 ring-gray-900/5 bg-white dark:bg-gray-700 dark:highlight-white/5 hidden">
+                        <li>
+                            <button type="button" class="w-full px-3 py-1 flex items-center text-sm/6 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/10 data-[selected=true]:bg-gray-50 dark:data-[selected=true]:bg-white/10" data-theme="light">
+                                <svg class="size-4 mr-3" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v1.5m0 17V22m7.07-2.929-1.06-1.06M5.99 5.989 4.928 4.93M22 12h-1.5m-17 0H2m17.071-7.071-1.06 1.06M5.99 18.011l-1.06 1.06" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Light
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" class="w-full px-3 py-1 flex items-center text-sm/6 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/10 data-[selected=true]:bg-gray-50 dark:data-[selected=true]:bg-white/10" data-theme="dark">
+                                <svg class="size-4 mr-3" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9m8 0v4m2-2h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Dark
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" class="w-full px-3 py-1 flex items-center text-sm/6 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/10 data-[selected=true]:bg-gray-50 dark:data-[selected=true]:bg-white/10" data-theme="system">
+                                <svg class="size-4 mr-3" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none"  xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="14" x="2" y="3" rx="2"/>
+                                    <path d="M8 21h8m-4-4v4"/>
+                                </svg>                                                  
+                                System
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                <a href="../index.html" class="btn btn-brand">
+                    <svg class="size-5 mr-2" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 17c-.8.622-1.85 1-3 1s-2.2-.378-3-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M2.352 13.214c-.353-2.298-.53-3.446-.096-4.465s1.398-1.715 3.325-3.108L7.021 4.6C9.418 2.867 10.617 2 12.001 2c1.382 0 2.58.867 4.978 2.6l1.44 1.041c1.927 1.393 2.89 2.09 3.325 3.108.434 1.019.258 2.167-.095 4.464l-.301 1.96c-.5 3.256-.75 4.884-1.919 5.856-1.168.971-2.875.971-6.29.971h-2.278c-3.414 0-5.122 0-6.29-.971-1.168-.972-1.418-2.6-1.918-5.857z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                    Home
+                </a>
+            </div>
+        </header>
+        <section class="px-6 pt-6 pb-4 mb-6 border-t border-gray-200 dark:border-white/10">
+            <h2 class="text-2xl font-semibold mb-6">
+                Button trigger
+            </h2>
+            <div class="py-6 flex items-center justify-center">
+                <div class="flex items-center gap-4">
+                    <button type="button" class="btn btn-info" data-ui-theme="true" data-mode="light">Light</button>
+                    <button type="button" class="btn btn-brand" data-ui-theme="true" data-mode="dark">Dark</button>
+                    <button type="button" class="btn btn-default" data-ui-theme="true" data-mode="system">System</button>
+                    <button type="button" class="btn btn-success" data-theme="system" data-ui-theme="true" data-theme-toggle="true">Toggle</button>
+                    <!-- <button type="button" class="btn btn-secondary" data-theme="system">Secondary</button>
+                    <button type="button" class="btn btn-primary" data-theme="system">Primary</button>
+                    <button type="button" class="btn btn-danger" data-theme="system">Danger</button>
+                    <a href="#" class="btn btn-brand" data-ui-theme="true" data-mode="system">Link</a> -->
+                </div>
+            </div>
+        </section>
+        <section class="px-6 pt-6 pb-4 mb-6 border-t border-gray-200 dark:border-white/10">
+            <h2 class="text-2xl font-semibold mb-6">
+                Dropdown trigger
+            </h2>
+            <div class="py-6 flex items-center justify-center">
+                <div class="w-full flex justify-center max-w-52">
+                    <div class="relative" data-theme-trigger>
+                        <button type="button" class="btn btn-primary" data-ui-dropdown="true">
+                            <svg class="dark:hidden" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v1.5m0 17V22m7.07-2.929-1.06-1.06M5.99 5.989 4.928 4.93M22 12h-1.5m-17 0H2m17.071-7.071-1.06 1.06M5.99 18.011l-1.06 1.06" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            <svg class="hidden dark:block" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9m8 0v4m2-2h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <ul class="py-2 absolute w-36 rounded-lg shadow-lg ring-1 ring-gray-900/5 bg-white dark:bg-gray-700 dark:highlight-white/5 hidden">
+                            <li>
+                                <button type="button" class="w-full px-3 py-1 flex items-center text-sm/6 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/10 data-[selected=true]:bg-gray-50 dark:data-[selected=true]:bg-white/10" data-theme="light">
+                                    <svg class="size-4 mr-3" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v1.5m0 17V22m7.07-2.929-1.06-1.06M5.99 5.989 4.928 4.93M22 12h-1.5m-17 0H2m17.071-7.071-1.06 1.06M5.99 18.011l-1.06 1.06" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    Light
+                                </button>
+                            </li>
+                            <li>
+                                <button type="button" class="w-full px-3 py-1 flex items-center text-sm/6 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/10 data-[selected=true]:bg-gray-50 dark:data-[selected=true]:bg-white/10" data-theme="dark">
+                                    <svg class="size-4 mr-3" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9m8 0v4m2-2h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Dark
+                                </button>
+                            </li>
+                            <li>
+                                <button type="button" class="w-full px-3 py-1 flex items-center text-sm/6 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/10 data-[selected=true]:bg-gray-50 dark:data-[selected=true]:bg-white/10" data-theme="system">
+                                    <svg class="size-4 mr-3" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none"  xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect width="20" height="14" x="2" y="3" rx="2"/>
+                                        <path d="M8 21h8m-4-4v4"/>
+                                    </svg>                                                  
+                                    System
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="px-6 pt-6 pb-4 mb-6 border-t border-gray-200 dark:border-white/10">
+            <h2 class="text-2xl font-semibold mb-6">
+                Select input trigger
+            </h2>
+            <div class="py-6 flex items-center justify-center">
+                <div class="w-full max-w-96">
+                    <select class="form-input" data-ui-theme="true" data-theme-link=".linked">
+                        <option value="light">Light</option>
+                        <option value="dark">Dark</option>
+                        <option value="system">System</option>
+                    </select>
+                </div>
+            </div>
+            <div class="py-6 flex items-center justify-center">
+                <div class="w-full max-w-96">
+                    <input class="form-input" type="text" name="sffsd" placeholder="Full name">
+                </div>
+            </div>
+        </section>
+        <section class="px-6 pt-6 pb-4 mb-6 border-t border-gray-200 dark:border-white/10">
+            <h2 class="text-2xl font-semibold mb-6">
+                Radio group trigger
+            </h2>
+            <div class="py-6 flex items-center justify-center">
+                <div class="flex items-center justify-center gap-6 w-full max-w-lg">
+                    <label class="form-label">
+                        <input class="form-radio linked" type="radio" name="themeRadio" value="light">
+                        Light
+                    </label>
+                    <label class="form-label">
+                        <input class="form-radio linked" type="radio" name="themeRadio" value="dark" data-ui-theme="true">
+                        Dark
+                    </label>
+                    <label class="form-label">
+                        <input class="form-radio linked" type="radio" name="themeRadio" value="system">
+                        System
+                    </label>
+                </div>
+            </div>
+        </section>
+        <section class="px-6 pt-6 pb-4 mb-6 border-t border-gray-200 dark:border-white/10">
+            <h2 class="text-2xl font-semibold mb-6">
+                Toggle checkbox trigger
+            </h2>
+            <div class="py-6 flex items-center justify-center">
+                <div class="flex items-center justify-center w-full max-w-36">
+                    <label class="form-label">
+                        <input class="form-checkbox" type="checkbox" data-theme-trigger>
+                        Dark Mode
+                    </label>
+                </div>
+            </div>
+        </section>
+        <section class="px-6 pt-6 pb-4 mb-6 border-t border-gray-200 dark:border-white/10">
+            <h2 class="text-2xl font-semibold mb-6">
+                Toggle switch trigger
+            </h2>
+            <div class="py-6 flex items-center justify-center">
+                <div class="flex items-center justify-center w-full max-w-36">
+                    <label class="form-label">
+                        <input class="form-switch" type="checkbox" role="switch" data-ui-theme="true" data-theme-toggle="true">
+                        Dark Mode
+                    </label>
+                </div>
+            </div>
+        </section>
+        <footer class="px-6 pb-6 pt-14">
+            <div class="text-sm/6 text-gray-400">Copyright © Anilla UI</div>
+        </footer>
+    </div>
+</body>
+</html>
