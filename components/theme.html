@@ -13,7 +13,6 @@
     <link rel="stylesheet" href="../src/style.css">
     <script src="../src/theme.js"></script>
     <script type="module" src="../src/main.js"></script>
-    <meta name="color-scheme" content="dark light">
 </head>
 <body>
     <div>
@@ -74,14 +73,14 @@
             </h2>
             <div class="py-6 flex items-center justify-center">
                 <div class="flex items-center gap-4">
-                    <button type="button" class="btn btn-info" data-ui-theme="true" data-mode="light">Light</button>
-                    <button type="button" class="btn btn-brand" data-ui-theme="true" data-mode="dark">Dark</button>
-                    <button type="button" class="btn btn-default" data-ui-theme="true" data-mode="system">System</button>
-                    <button type="button" class="btn btn-success" data-theme="system" data-ui-theme="true" data-theme-toggle="true">Toggle</button>
+                    <button type="button" class="btn btn-info aria-pressed:inset-shadow-sm/70" data-mode="light" theme-trigger>Light</button>
+                    <button type="button" class="btn btn-brand aria-pressed:inset-shadow-sm/70" data-mode="dark" theme-trigger>Dark</button>
+                    <button type="button" class="btn btn-default aria-pressed:inset-shadow-sm/70" data-mode="system" theme-trigger>System</button>
+                    <button type="button" class="btn btn-success aria-pressed:inset-shadow-sm/70" theme-trigger>Toggle</button>
+                    <a href="#" class="btn btn-brand aria-pressed:inset-shadow-sm/70" theme-trigger>Link</a>
                     <!-- <button type="button" class="btn btn-secondary" data-theme="system">Secondary</button>
                     <button type="button" class="btn btn-primary" data-theme="system">Primary</button>
-                    <button type="button" class="btn btn-danger" data-theme="system">Danger</button>
-                    <a href="#" class="btn btn-brand" data-ui-theme="true" data-mode="system">Link</a> -->
+                    <button type="button" class="btn btn-danger" data-theme="system">Danger</button> -->
                 </div>
             </div>
         </section>
@@ -91,7 +90,7 @@
             </h2>
             <div class="py-6 flex items-center justify-center">
                 <div class="w-full flex justify-center max-w-52">
-                    <div class="relative" data-theme-trigger>
+                    <div class="relative">
                         <button type="button" class="btn btn-primary" data-ui-dropdown="true">
                             <svg class="dark:hidden" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v1.5m0 17V22m7.07-2.929-1.06-1.06M5.99 5.989 4.928 4.93M22 12h-1.5m-17 0H2m17.071-7.071-1.06 1.06M5.99 18.011l-1.06 1.06" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
@@ -137,7 +136,7 @@
             </h2>
             <div class="py-6 flex items-center justify-center">
                 <div class="w-full max-w-96">
-                    <select class="form-input" data-ui-theme="true" data-theme-link=".linked">
+                    <select class="form-input" theme-trigger>
                         <option value="light">Light</option>
                         <option value="dark">Dark</option>
                         <option value="system">System</option>
@@ -157,15 +156,15 @@
             <div class="py-6 flex items-center justify-center">
                 <div class="flex items-center justify-center gap-6 w-full max-w-lg">
                     <label class="form-label">
-                        <input class="form-radio linked" type="radio" name="themeRadio" value="light">
+                        <input class="form-radio" type="radio" name="themeRadio" value="light" theme-trigger>
                         Light
                     </label>
                     <label class="form-label">
-                        <input class="form-radio linked" type="radio" name="themeRadio" value="dark" data-ui-theme="true">
+                        <input class="form-radio" type="radio" name="themeRadio" value="dark" theme-trigger>
                         Dark
                     </label>
                     <label class="form-label">
-                        <input class="form-radio linked" type="radio" name="themeRadio" value="system">
+                        <input class="form-radio" type="radio" name="themeRadio" value="system" theme-trigger>
                         System
                     </label>
                 </div>
@@ -178,7 +177,7 @@
             <div class="py-6 flex items-center justify-center">
                 <div class="flex items-center justify-center w-full max-w-36">
                     <label class="form-label">
-                        <input class="form-checkbox" type="checkbox" data-theme-trigger>
+                        <input class="form-checkbox" type="checkbox" theme-trigger>
                         Dark Mode
                     </label>
                 </div>
@@ -191,7 +190,7 @@
             <div class="py-6 flex items-center justify-center">
                 <div class="flex items-center justify-center w-full max-w-36">
                     <label class="form-label">
-                        <input class="form-switch" type="checkbox" role="switch" data-ui-theme="true" data-theme-toggle="true">
+                        <input class="form-switch" type="checkbox" role="switch" theme-trigger>
                         Dark Mode
                     </label>
                 </div>
